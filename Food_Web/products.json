@@ -1,0 +1,64 @@
+[
+    {
+        "id": 1,
+        "name": "Double Beef Burger",
+        "price":  "₱200",
+        "image": "images/burger.png"
+    },
+
+    {
+        "id": 2,
+        "name": "Lechon Manok",
+        "price":  "₱280",
+        "image": "images/lechonmanok.jpg"
+    },
+
+    {
+        "id": 3,
+        "name": "Palabok ni Tiya Fe",
+        "price":  "₱250",
+        "image": "images/palabok.jpg"
+    },
+
+    {
+        "id": 4,
+        "name": "Hot Pizza",
+        "price":  "₱200",
+        "image": "images/pizza.png"
+    },
+
+    {
+        "id": 5,
+        "name": "fried-chicken",
+        "price":  "₱50",
+        "image": "images/fried-chicken.png"
+    },
+
+    {
+        "id": 6,
+        "name": "lasagna",
+        "price":  "₱239",
+        "image": "images/lasagna.png"
+    },
+
+    {
+        "id": 7,
+        "name": "sandwich",
+        "price":  "₱40",
+        "image": "images/sandwich.png"
+    },
+
+    {
+        "id": 8,
+        "name": "spaghetti",
+        "price":  "₱150",
+        "image": "images/spaghetti.png"
+    },
+
+    {
+        "id": 9,
+        "name": "spring-roll",
+        "price":  "₱120",
+        "image": "images/chicken-roll.png"
+    }
+]
